@@ -1,4 +1,3 @@
-# prompt
 ## 🔍 Code Review & Debugging
 
 ### Code Review
